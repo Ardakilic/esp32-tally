@@ -4,7 +4,7 @@
 # footprint). Pinned to the minor on purpose, together with requirements.txt:
 # a floating `python:3-slim` + unpinned wheels silently re-triangulate every
 # published STL (same geometry, different bytes) on the next image rebuild.
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # Liberation Sans: metric-compatible Arial substitute for the lid engraving.
 # The one input left unpinned on purpose (a hard apt pin would break the build
